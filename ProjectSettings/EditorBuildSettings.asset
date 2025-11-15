@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/OutdoorsScene.unity
+    guid: 8124e5870f4fd4c779e7a5f994e84ad1
+  - enabled: 1
+    path: Assets/Scenes/Prescane/PreLoadingScane.unity
+    guid: da8a3351aca22b741a4f006d07201be0
+  - enabled: 1
+    path: Assets/Scenes/Main_Menu/Main Menu.unity
+    guid: 5a7593b5f3ab4d44fa452a015cd6621d
+  - enabled: 1
+    path: Assets/Scenes/Prescane/LoadingScreen.unity
+    guid: f44194a082deae04dae5caca6c01c0f3
+  - enabled: 1
+    path: Assets/Scenes/Level_01_Wardcrest/Level_01_Wardcrest.unity
+    guid: 2d4327d9047bde84d9a7e9790a9e17de
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 35845fe01580c41289b024647b1d1c53, type: 3}
+  m_UseUCBPForAssetBundles: 0

@@ -1,0 +1,34 @@
+[LARGE UNITY GITIGNORE START]
+
+# Unity generated
+Library/
+Temp/
+Obj/
+Logs/
+MemoryCaptures/
+
+# Builds
+Build/
+Builds/
+
+# Visual Studio / Rider
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Crash reports
+sysinfo.txt
+
+# Unity cache
+*.unitypackage
+
+# OS
+.DS_Store
+Thumbs.db
+
+[LARGE UNITY GITIGNORE END]
